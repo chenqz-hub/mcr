@@ -2,7 +2,7 @@
 # additional software: Tesseract-OCR, Tesseract-OCR-chi-sim, Tesseract-OCR-eng
 pytesseract==0.3.13
 pandas==2.2.0
-Pillow==10.4.0
+Pillow==12.2.0
 opencv-python==4.10.0.84
 tqdm==4.66.4
 paddleocr==2.9.1
